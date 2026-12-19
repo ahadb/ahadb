@@ -1,8 +1,10 @@
-I build data-intensive end-to-end systems for the enterprise and beyond.
+I build data-intensive, end-to-end systems for the enterprise and beyond.
 
 AI-assisted development. Human judgment where it matters.
 
-Extended into AI integration — RAG pipelines, LLM workflows, and intelligent interfaces built with the same engineering discipline as the rest of the stack.
+Now focused on applied AI and AI security: agents, evals, and guardrails,
+built with the same engineering discipline as the rest of the stack,
+and red-teamed before anyone else gets the chance.
 
 [ahadbokhari.com](https://www.ahadbokhari.com/) · [ahadb.github.io](https://ahadb.github.io/)
 
